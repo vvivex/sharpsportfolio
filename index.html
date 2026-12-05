@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sharp's Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div><div class="halo" aria-hidden="true"></div><div class="sp" id="sp" aria-hidden="true"></div>
+
+<nav id="nav"><div class="wrap">
+  <a class="brand d" href="#top"><i>S</i><b>SHARP</b></a>
+  <div class="links">
+    <a class="nl home on" href="#top">Home</a>
+    <button class="blk copy" type="button" aria-label="Copy Discord username">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.32 4.37A19.8 19.8 0 0 0 15.4 2.84a13.6 13.6 0 0 0-.63 1.29 18.4 18.4 0 0 0-5.52 0 13.4 13.4 0 0 0-.64-1.29 19.7 19.7 0 0 0-4.92 1.53C.56 9.04-.29 13.6.13 18.1a19.9 19.9 0 0 0 6.03 3.05 14.7 14.7 0 0 0 1.29-2.1 12.9 12.9 0 0 1-2.03-.97c.17-.12.34-.25.5-.38a14.2 14.2 0 0 0 12.16 0c.16.13.33.26.5.38-.65.39-1.33.71-2.04.98.37.74.8 1.44 1.29 2.1a19.8 19.8 0 0 0 6.04-3.06c.5-5.21-.84-9.73-3.55-13.73ZM8.02 15.33c-1.18 0-2.16-1.09-2.16-2.42 0-1.34.96-2.43 2.16-2.43 1.21 0 2.18 1.1 2.16 2.43 0 1.33-.96 2.42-2.16 2.42Zm7.97 0c-1.18 0-2.15-1.09-2.15-2.42 0-1.34.95-2.43 2.15-2.43 1.21 0 2.18 1.1 2.16 2.43 0 1.33-.95 2.42-2.16 2.42Z"/></svg>
+      <span>Discord</span>
+    </button>
+    <button class="nl copy" type="button">Contact</button>
+  </div>
+</div></nav>
+
+<header class="wrap hero" id="top">
+  <div>
+    <h1 class="d"><span><b>Sharp's</b></span> <span><b>Portfolio</b></span></h1>
+    <div class="rule"></div>
+    <p class="about">Hey, I'm <strong>Sharp</strong>. I script and build Roblox games in R6: clean, modular Luau systems on the back end and maps that feel as good to play as they look. Below are the projects I'm proudest of.</p>
+    <div class="cta"><a class="blk solid" href="#work">View work</a><button class="blk copy" type="button">Copy Discord</button></div>
+  </div>
+  <aside class="dc" id="dc" aria-label="Discord profile"><span class="dc-shine" aria-hidden="true"></span>
+    <div class="dc-ban"><span class="live"><i></i><span id="dcLive">Connecting</span></span></div>
+    <div class="dc-top">
+      <div class="av" id="dcAv" data-s="offline"><img id="dcImg" alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" referrerpolicy="no-referrer"><span class="ds" id="dcSt"></span></div>
+    </div>
+    <div class="dc-body">
+      <div class="dn" id="dcName">Sharp</div>
+      <div class="un" id="dcUser">judgementchain.</div>
+      <div class="stl"><span class="sl" id="dcStatus">Offline</span><span class="cs" id="dcCustom"></span></div>
+      <div id="dcActs"></div>
+      <div class="dc-btns"><button class="blk solid copy" type="button">Copy username</button><a class="blk" id="dcLink" href="https://discord.com/users/" target="_blank" rel="noopener noreferrer">Open profile</a></div>
+    </div>
+  </aside>
+</header>
+
+<section class="wrap work" id="work">
+  <div class="head rv">
+    <h2 class="d" data-scr>Selected work</h2>
+    <p class="note">Sample projects shown; add your own in config.json.</p>
+  </div>
+  <div class="tabs rv" role="tablist" aria-label="Portfolio categories" id="tabs">
+    <span class="ind" id="ind"></span>
+  </div>
+  <div class="bar rv">
+    <button class="arr" id="prev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div class="sb" id="sb" role="scrollbar" aria-controls="track" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Scroll projects" tabindex="0"><i id="pg"></i></div>
+    <button class="arr" id="next" type="button" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <div class="track rv" id="track" role="tabpanel" tabindex="0" aria-live="polite"></div>
+</section>
+
+<section class="contact"><div class="wrap rv">
+  <div><h2 class="d" data-scr>Got a project in mind?</h2><p>Message me on Discord: <code>judgementchain.</code></p></div>
+  <button class="blk solid copy" type="button" style="min-height:56px;padding:0 26px">Copy username</button>
+</div></section>
+<footer><div class="wrap"><span>© <span id="yr"></span> Sharp</span><span>Roblox scripting and building</span></div></footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+  <div class="shade" data-close></div>
+  <div class="box">
+    <div class="vid" id="mv"></div>
+    <div class="mb">
+      <div><div class="k" id="mk"></div><h3 class="d" id="mt"></h3></div>
+      <div class="acts"><a class="blk solid game" id="mg" href="#" target="_blank" rel="noopener noreferrer" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg><span>Play Game</span></a>
+      <button class="x" type="button" data-close><svg viewBox="0 0 14 14"><path d="M1 1l12 12M13 1L1 13"/></svg>Close</button></div>
+      <p id="md"></p>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"><span class="ck"><svg viewBox="0 0 16 16"><path d="M2 8.5l4 4 8-9"/></svg></span><span id="tt">Discord username copied to clipboard</span><i></i></div>
+
+<script src="script.js" defer></script>
+
+<div class="cur" id="cur" aria-hidden="true"></div><div class="cur dot" id="curd" aria-hidden="true"></div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+{
+  "discordUsername": "judgementchain.",
+  "discordUserId": "1528400076857151710",
+
+  "_howTo": [
+    "Add a project by copying one block inside items and changing it.",
+    "title: name on the square.  description: short text on the square and in the popup.",
+    "category: Scripting or Building.  personalPick: true also shows it in the Personal Picks tab.",
+    "video: a YouTube link (youtube.com/watch?v=..., youtu.be/..., or /shorts/...) or a direct .mp4 or .webm link.",
+    "cover: an image link for the square. Leave it empty and the site makes a cover from the video (YouTube thumbnail, or a frame from the .mp4).",
+    "gameLink: a link to the Roblox game (https://www.roblox.com/games/...). When set, a Play Game button shows in the popup. Leave empty to hide it.",
+    "With no video and no cover, the site draws a placeholder cover and the popup says Video coming soon."
+  ],
+
+  "items": [
+    {
+      "title": "Combat Framework",
+      "description": "Server-authoritative R6 melee system with hitbox queuing, combos, stuns, ragdoll physics and client-side prediction for snappy feel.",
+      "category": "Scripting",
+      "personalPick": true,
+      "video": "https://files.catbox.moe/tbyj8y.mp4",
+      "cover": "https://cdn.discordapp.com/attachments/1541455512468725784/1578888853169901588/image.png?ex=6b15d654&is=6b1484d4&hm=0349e9e692d1990e4d2647c689ecdfb011d8d1d850efe23ee7fe703716fcd0d4&",
+      "gameLink": "https://www.roblox.com/games/76965698112206/Vensura-Battlegrounds"
+    },
+    {
+      "title": "Scripted Skills w/ VFX",
+      "description": "The VFX are lower quality due to Roblox Studio testing limitations, but the skills are fully functional and use module scripts to manage/create them and connect them to their character. Also uses damage tags and knockback and ragdoll from 'Combat Framework'.",
+      "category": "Scripting",
+      "personalPick": false,
+      "video": "https://files.catbox.moe/tmu3vo.mp4",
+      "cover": "",
+      "gameLink": "https://www.roblox.com/games/76965698112206/Vensura-Battlegrounds"
+    },
+    {
+      "title": "Emote System",
+      "description": "Fully scripted emote system. Emote wheel with animations, vfx, sound effects, and camera shake. Uses a module script to manage emotes and connect them to their sfx/vfx/animations. Also rewards random emotes every 50 'Kills' leaderstat.",
+      "category": "Scripting",
+      "personalPick": true,
+      "video": "https://files.catbox.moe/ihscrm.mp4",
+      "cover": "",
+      "gameLink": "https://www.roblox.com/games/76965698112206/Vensura-Battlegrounds"
+    },
+    {
+      "title": "Demon Slayer Inspired Map",
+      "description": "Part map inspired by the anime Demon Slayer. Includes a village, forest, caves, hills, snow biome. All created by me.",
+      "category": "Building",
+      "personalPick": true,
+      "video": "https://files.catbox.moe/sgmx81.mp4",
+      "cover": "",
+      "gameLink": ""
+    },
+    {
+      "title": "Quest System",
+      "description": "Secure quest system that allows players to accept quests, complete objectives, and receive rewards. Includes a quest GUI with the quest details and progress.",
+      "category": "Scripting",
+      "personalPick": true,
+      "video": "https://files.catbox.moe/wbazk3.mp4",
+      "cover": "",
+      "gameLink": ""
+    }
+  ]
+}
